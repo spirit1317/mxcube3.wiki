@@ -18,7 +18,7 @@ Example:
 ```yml
 _initialise_class:
     class: mxcubecore.HardwareObjects.Beamline.Beamline
-	mode: devel
+    mode: devel
 ```
 
 ### `_objects`
